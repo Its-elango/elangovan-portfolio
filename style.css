@@ -1593,3 +1593,84 @@ nav {
         animation: none;
     }
 }
+.company-heading {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+    .company-heading h3 {
+        margin: 0;
+        font-size: 20px;
+    }
+
+.company-logo {
+    width: 70px;
+    height: 40px;
+    object-fit: contain;
+    display: block;
+    
+}
+
+
+/* AWARD CERTIFICATE CARD */
+
+.award-cert-card {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 25px;
+    align-items: center;
+}
+
+.award-details {
+    min-width: 0;
+}
+
+    .award-details .cert-icon {
+        margin-bottom: 20px;
+    }
+
+    .award-details .cert-content {
+        width: 100%;
+    }
+
+.award-image {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    border-radius: 10px;
+    background: #020c1b;
+    padding: 8px;
+}
+
+    .award-image img {
+        width: 100%;
+        max-height: 280px;
+        object-fit: fill;
+        border-radius: 6px;
+        cursor: pointer;
+        transition: transform 0.4s ease;
+    }
+
+        .award-image img:hover {
+            transform: scale(1.04);
+        }
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+    .award-cert-card {
+        grid-template-columns: 1fr;
+    }
+
+    .award-image {
+        margin-top: 10px;
+    }
+
+        .award-image img {
+            max-height: 250px;
+        }
+}
+
